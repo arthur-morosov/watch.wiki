@@ -5,6 +5,8 @@ Bq25570 ltc3330 tps62736
 * Микроконтроллер picoPower (ATmega644PA-AU) lgt8f328p-qfp
 * RTC DS1337+ 
 PCF8563
+* Logic level shifter TXU0204 
+LFS0204
 * Датчик температуры инфракрасный GY-906 MLX90614
 * Компас QMC5883L Напряжение питания: 2.16V To 3.6V
 * Датчик давления 
