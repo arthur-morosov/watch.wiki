@@ -10,7 +10,7 @@ https://www.lab4iot.com/2019/07/29/energy-harvesting-tutorial-with-the-ti-bq2557
 PCF8563 от 1B до 5.5B 0.25uA
 * Logic level shifter TXU0204 
 LFS0204
-* Датчик температуры инфракрасный GY-906 MLX90614  25mA 3.6В или 5В
+* Датчик температуры инфракрасный GY-906 MLX90614Bxx MLX90614Dxx   2.5mA (6uA sleep)  от 2.6В до 3.6В 
 * Компас QMC5883L Напряжение питания: 2.16V To 3.6V 2.6mA (3uA standby)
 * Датчик давления 
 * Гироскоп/акселерометр MPU6050 Напряжение питания: 3.3В ??
