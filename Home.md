@@ -1,6 +1,9 @@
 * Панель солнечной батареи (2v 30mA)
+
 * Зарядное устройство MAX17220 (MAX17222...)
 Bq25570 ltc3330 tps62736
+https://www.lab4iot.com/2019/07/29/energy-harvesting-tutorial-with-the-ti-bq25570-part-1/
+
 * Аккумулятор LiR1254 (LiR1452)
 * Микроконтроллер picoPower (ATmega644PA-AU) lgt8f328p-qfp
 * RTC DS1337+ 
