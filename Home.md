@@ -14,6 +14,7 @@ LFS0204
 * Компас QMC5883L Напряжение питания: 2.16V To 3.6V 2.6mA (3uA standby)
 * Датчик давления 
 * Гироскоп/акселерометр MPU6050 Напряжение питания: 3.3В ??
+
  ADXL345 Напряжение питания: от 2 до 3.6В 40uA (0.1uA standby)
 https://robot-kit.ru/article/Accelerometer-Arduino-ADXL345/
 
