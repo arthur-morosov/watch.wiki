@@ -7,7 +7,7 @@ https://www.lab4iot.com/2019/07/29/energy-harvesting-tutorial-with-the-ti-bq2557
 * Аккумулятор LiR1254 (LiR1452)
 * Микроконтроллер picoPower (ATmega644PA-AU) lgt8f328p-qfp
 * RTC DS1337+ 
-PCF8563 от 1B до 5.5B 0.25uA
+* PCF8563 от 1B до 5.5B 0.25uA
 * Logic level shifter TXU0204 
 LFS0204
 * Датчик температуры инфракрасный GY-906 MLX90614Bxx MLX90614Dxx   2.5mA (6uA sleep)  от 2.6В до 3.6В 
@@ -19,5 +19,5 @@ LFS0204
 https://robot-kit.ru/article/Accelerometer-Arduino-ADXL345/
 
 * GPS GP02 Напряжение питания: от 2.7 до 3.6 В 25-100mA (20uA sleep, 8uA standby)
-
-Антенна ANCG11G57SAA160
+* Gps amplifier max2569elt 
+* Антенна ANCG11G57SAA160
