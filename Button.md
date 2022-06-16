@@ -4,7 +4,7 @@ Timer -
 
 Stopwatch ***
 
-Gps --*
+Gps --* X Y
 
 Height ****
 
