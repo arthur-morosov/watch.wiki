@@ -21,3 +21,7 @@ Thermometer??
 Power (battery) *--*
 
 Alarm *-
+
+Calendar
+
+Timezone 
