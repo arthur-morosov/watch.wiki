@@ -14,7 +14,7 @@ Direction -**
 
 Back to point -***
 
-Compass -*-*
+Compass - * - *
 
 Thermometer??
 
