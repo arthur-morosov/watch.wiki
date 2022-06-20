@@ -1,26 +1,26 @@
-Watch *--
+Watch о--
 
 Timer -
 
-Stopwatch ***
+Stopwatch ооо
 
-Gps --* X Y
+Gps --о X Y
 
-Height ****
+Height оооо
 
-Velocity ***-
+Velocity ооо-
 
-Direction -**
+Direction -оо
 
-Back to point -***
+Back to point -ооо
 
-Compass - * - *
+Compass -о-о
 
 Thermometer??
 
-Power (battery) *--*
+Power (battery) о--о
 
-Alarm *-
+Alarm о-
 
 Calendar
 
