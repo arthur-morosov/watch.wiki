@@ -16,7 +16,7 @@ Back to point -ооо
 
 Compass -о-о
 
-Thermometer??
+Thermometer --
 
 Power (battery) о--о
 
