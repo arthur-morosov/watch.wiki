@@ -24,4 +24,4 @@ Alarm о-
 
 Calendar
 
-Timezone 
+Timezone --oo
