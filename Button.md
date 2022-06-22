@@ -4,7 +4,7 @@ Timer -
 
 Stopwatch ооо
 
-Gps --о X Y
+Gps --о X -oo- Y -o--
 
 Height оооо
 
