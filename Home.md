@@ -21,5 +21,6 @@ BM612
 https://robot-kit.ru/article/Accelerometer-Arduino-ADXL345/
 
 * GPS GP02 Напряжение питания: от 2.7 до 3.6 В 25-100mA (20uA sleep, 8uA standby)
+ATGM336H
 * Gps amplifier max2659elt 
 * Антенна ANCG11G57SAA160
