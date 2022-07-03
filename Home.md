@@ -5,8 +5,8 @@
   * ltc3330 
   * tps62736 
   * AEM10941 
-  * spv1050
-  * Bq25570 https://www.lab4iot.com/2019/07/29/energy-harvesting-tutorial-with-the-ti-bq25570-part-1/
+  * spv1050 current 200mA ???
+  * Bq25570 https://www.lab4iot.com/2019/07/29/energy-harvesting-tutorial-with-the-ti-bq25570-part-1/ current 110mA
 
 * Аккумулятор LiR1654 
 * Микроконтроллер picoPower (ATmega644PA-AU) lgt8f328p-qfp
