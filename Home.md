@@ -1,27 +1,27 @@
 * Панель солнечной батареи (2v 30mA)
 
-* Зарядное устройство MAX17220 (MAX17222...)
-Bq25570 ltc3330 tps62736 AEM10941 spv1050
-https://www.lab4iot.com/2019/07/29/energy-harvesting-tutorial-with-the-ti-bq25570-part-1/
+* Зарядное устройство 
+  * MAX17220 (MAX17222...)
+  * ltc3330 
+  * tps62736 
+  * AEM10941 
+  * spv1050
+  * Bq25570 https://www.lab4iot.com/2019/07/29/energy-harvesting-tutorial-with-the-ti-bq25570-part-1/
 
-* Аккумулятор LiR1254 (LiR1454, LiR1654)
+* Аккумулятор LiR1654 
 * Микроконтроллер picoPower (ATmega644PA-AU) lgt8f328p-qfp
 * RTC 
   * DS1337+ 
   * PCF8563 от 1B до 5.5B 0.25uA
-* Logic level shifter TXU0204 
-LFS0204
 * Датчик температуры инфракрасный GY-906 MLX90614Bxx MLX90614Dxx   2.5mA (6uA sleep)  от 2.6В до 3.6В 
 
 BM612
 * Компас QMC5883L Напряжение питания: 2.16V To 3.6V 2.6mA (3uA standby)
-* Датчик давления 
-* Гироскоп/акселерометр MPU6050 Напряжение питания: 3.3В ??
-
- ADXL345 Напряжение питания: от 2 до 3.6В 40uA (0.1uA standby)
-https://robot-kit.ru/article/Accelerometer-Arduino-ADXL345/
+* Гироскоп/акселерометр
+  * MPU6050 Напряжение питания: 3.3В ??
+  * ADXL345 Напряжение питания: от 2 до 3.6В 40uA (0.1uA standby) https://robot-kit.ru/article/Accelerometer-Arduino-ADXL345/
 
 * GPS GP02 Напряжение питания: от 2.7 до 3.6 В 25-100mA (20uA sleep, 8uA standby)
-ATGM336H
+  * ATGM336H
 * Gps amplifier max2659elt 
 * Антенна ANCG11G57SAA160
