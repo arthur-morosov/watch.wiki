@@ -9,7 +9,7 @@
   * Bq25570 https://www.lab4iot.com/2019/07/29/energy-harvesting-tutorial-with-the-ti-bq25570-part-1/ current 110mA
 
 * Аккумулятор LiR1654 
-* Микроконтроллер picoPower (ATmega644PA-AU) lgt8f328p-qfp
+* Микроконтроллер picoPower (ATmega644PA-AU) lgt8f328p-qfp STM32G030F6
 * RTC 
   * DS1337+ 
   * PCF8563 от 1B до 5.5B 0.25uA
