@@ -1,11 +1,15 @@
 * Панель солнечной батареи (2v 30mA)
 
 * Зарядное устройство 
+  * ADP5090, ADP5091, ADP5092
+  * BQ25504, BQ25505, BQ25570
+  * LTC3106, LTC3107, LTC3108, LTC3109 
+  * LTC3330, LTC3331, LTC3588
+  * S6AE101A, S6AE102A/3A, MB39C811 
+  * EM8500
   * MAX17220 (MAX17222...)
-  * ltc3330 
-  * tps62736 
   * AEM10941 
-  * spv1050 current 200mA ???
+  * SPV1050 current 200mA ???
   * Bq25570 https://www.lab4iot.com/2019/07/29/energy-harvesting-tutorial-with-the-ti-bq25570-part-1/ current 110mA
 
 * Аккумулятор LiR1654 
