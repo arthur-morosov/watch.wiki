@@ -1,21 +1,17 @@
-* Панель солнечной батареи (2v 30mA)
+* Панель солнечной батареи (1v 80mA)
 
-* Зарядное устройство 
-  * ADP5090, ADP5091, ADP5092
-  * BQ25504, BQ25505, BQ25570
-  * LTC3106, LTC3107, LTC3108, LTC3109 
-  * LTC3330, LTC3331, LTC3588
-  * S6AE101A, S6AE102A/3A, MB39C811 
-  * EM8500
-  * MAX17220 (MAX17222...)
-  * AEM10941 
+* Зарядное устройство (MPPT, current 100mA, Vin 1V, Vout 3.3V)
+  * ADP5091, ADP5092 current 150mA
   * SPV1050 current 200mA ???
   * Bq25570 https://www.lab4iot.com/2019/07/29/energy-harvesting-tutorial-with-the-ti-bq25570-part-1/ current 110mA
 
+* Драйвер двигателя (3V, PHASE/ENABLE, sleep)
+  * TMC2300
+  * DRV8834, DRV8835, DRV8836
+  * STSPIN240
+
 * Аккумулятор LiR1654 
-* Микроконтроллер STM32L031F6x
-* RTC ???
-  * PCF8563 от 1B до 5.5B 0.25uA 400kHz i2c
+* Микроконтроллер STM32L031F6x (ATSAML10D16A)
 * Датчик температуры инфракрасный GY-906 MLX90614Bxx MLX90614Dxx   2.5mA (6uA sleep)  от 2.6В до 3.6В
 
 BM612
