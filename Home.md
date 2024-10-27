@@ -12,7 +12,7 @@
 
 * Аккумулятор LiR1654 
 * Микроконтроллер STM32L031F6x (ATSAML10D16A)
-* Датчик температуры инфракрасный GY-906 MLX90614Bxx MLX90614Dxx   2.5mA (6uA sleep)  от 2.6В до 3.6В
+* Датчик температуры инфракрасный GY-906 MLX90614Bxx MLX90614Dxx i2c 2.5mA (6uA sleep)  от 2.6В до 3.6В
 
 BM612
 * Компас QMC5883L Напряжение питания: 2.16V To 3.6V 2.6mA (3uA standby) i2c 400kHz
@@ -21,7 +21,7 @@ BM612
   * ADXL345 Напряжение питания: от 2 до 3.6В 40uA (0.1uA standby) https://robot-kit.ru/article/Accelerometer-Arduino-ADXL345/ i2c 400kHz
 
 * GPS GP02 Напряжение питания: от 2.7 до 3.6 В 25-100mA (20uA sleep, 8uA standby)
-  * ATGM336H
+  * ATGM336H UART
 * Gps amplifier max2659elt
 * Антенна ANCG11G57SAA160
 * EEPROM M24256 i2c 400kHz
